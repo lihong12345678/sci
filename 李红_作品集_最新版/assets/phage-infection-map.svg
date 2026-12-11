@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1520 980" width="1520" height="980">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="80%">
+      <stop offset="0%" stop-color="#191b21"/>
+      <stop offset="100%" stop-color="#0a0b0e"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#20232a"/>
+      <stop offset="100%" stop-color="#14161b"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6b82"/>
+      <stop offset="100%" stop-color="#c2183d"/>
+    </linearGradient>
+    <linearGradient id="bact" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b4a55"/>
+      <stop offset="100%" stop-color="#1a2c34"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+
+    <!-- Reusable bacteriophage: head up, tail down. Bounding ~ x0-80, y0-158 -->
+    <g id="phage">
+      <!-- icosahedral head -->
+      <polygon points="40,6 68,22 68,56 40,72 12,56 12,22" fill="url(#head)" fill-opacity="0.16" stroke="#ff5a78" stroke-width="2.2"/>
+      <polygon points="40,6 68,22 40,38 12,22" fill="#ff284b" fill-opacity="0.28"/>
+      <polygon points="40,38 68,22 68,56 40,72" fill="#ff284b" fill-opacity="0.12"/>
+      <path d="M24 30 q16 -10 32 0 q-16 10 -32 0 q16 10 32 0 q-16 10 -32 0" fill="none" stroke="#ff9db0" stroke-width="1.6" opacity="0.95"/>
+      <!-- collar -->
+      <rect x="34" y="72" width="12" height="7" fill="#ff284b" opacity="0.9"/>
+      <!-- sheath -->
+      <rect x="32" y="79" width="16" height="42" rx="3" fill="none" stroke="#ff5a78" stroke-width="2"/>
+      <g stroke="#ff6b82" stroke-width="1.2" opacity="0.65">
+        <line x1="32" y1="87" x2="48" y2="87"/><line x1="32" y1="95" x2="48" y2="95"/>
+        <line x1="32" y1="103" x2="48" y2="103"/><line x1="32" y1="111" x2="48" y2="111"/>
+      </g>
+      <!-- base plate -->
+      <path d="M28 121 h24 l6 7 h-36 z" fill="#ff284b" opacity="0.9"/>
+      <!-- tail fibers -->
+      <g fill="none" stroke="#ff6b82" stroke-width="2" stroke-linecap="round">
+        <path d="M30 128 q-14 12 -22 24 q-6 8 -14 9"/>
+        <path d="M34 128 q-9 15 -16 28 q-5 9 -12 12"/>
+        <path d="M50 128 q14 12 22 24 q6 8 14 9"/>
+        <path d="M46 128 q9 15 16 28 q5 9 12 12"/>
+      </g>
+    </g>
+
+    <!-- Reusable intact bacterium (rod / capsule), centered at (0,0), width 190 height 96 -->
+    <g id="bacterium">
+      <rect x="-95" y="-48" width="190" height="96" rx="46" fill="url(#bact)" stroke="#6fb3c9" stroke-width="2.4"/>
+      <rect x="-88" y="-41" width="176" height="82" rx="40" fill="none" stroke="#6fb3c9" stroke-width="1" opacity="0.45"/>
+      <g fill="#6fb3c9" opacity="0.5">
+        <circle cx="-60" cy="-18" r="2"/><circle cx="-30" cy="22" r="2"/><circle cx="10" cy="-24" r="2"/>
+        <circle cx="44" cy="16" r="2"/><circle cx="70" cy="-10" r="2"/><circle cx="-8" cy="30" r="2"/>
+      </g>
+      <!-- nucleoid -->
+      <path d="M-58 6 q22 -22 44 -4 q20 -18 40 2 q18 -10 30 8" fill="none" stroke="#9fd6e6" stroke-width="2" opacity="0.55" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- ===== Background ===== -->
+  <rect width="1520" height="980" fill="url(#bg)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#ffffff" stroke-width="0.5" opacity="0.035">
+    <path d="M0 120 H1520 M0 240 H1520 M0 360 H1520 M0 480 H1520 M0 600 H1520 M0 720 H1520 M0 840 H1520"/>
+    <path d="M120 0 V980 M280 0 V980 M440 0 V980 M600 0 V980 M760 0 V980 M920 0 V980 M1080 0 V980 M1240 0 V980 M1400 0 V980"/>
+  </g>
+
+  <!-- ===== Header ===== -->
+  <text x="60" y="78" fill="#f5f1ef" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="40" font-weight="700" letter-spacing="2">噬菌体侵染细菌 · 机制演绎</text>
+  <text x="60" y="112" fill="#8e8783" font-family="Georgia,serif" font-size="17" letter-spacing="3">BACTERIOPHAGE INFECTION CYCLE · SCIENTIFIC VISUALIZATION</text>
+  <g transform="translate(1300,70)">
+    <rect x="0" y="0" width="160" height="40" rx="20" fill="none" stroke="#ff284b" stroke-width="1.5" opacity="0.9"/>
+    <text x="80" y="26" text-anchor="middle" fill="#ff6b82" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" letter-spacing="2">Concept Study</text>
+  </g>
+  <line x1="60" y1="138" x2="1460" y2="138" stroke="#ffffff" stroke-width="1" opacity="0.08"/>
+
+  <!-- ===== Stage panels ===== -->
+  <!-- Panel template repeated; local group translated -->
+
+  <!-- Stage 01 吸附 -->
+  <g transform="translate(40,170)">
+    <rect x="0" y="0" width="280" height="640" rx="18" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.07"/>
+    <circle cx="46" cy="46" r="24" fill="#ff284b"/>
+    <text x="46" y="54" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="22" font-weight="700">01</text>
+    <text x="82" y="54" fill="#f5f1ef" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700">吸附</text>
+    <text x="82" y="78" fill="#8e8783" font-family="Georgia,serif" font-size="13" letter-spacing="1.5">ADSORPTION</text>
+
+    <!-- illustration -->
+    <g transform="translate(0,60)">
+      <!-- bacterium -->
+      <use xlink:href="#bacterium" x="140" y="380"/>
+      <!-- receptors -->
+      <g fill="#ff6b82">
+        <circle cx="108" cy="332" r="3.4"/><circle cx="140" cy="330" r="3.4"/><circle cx="172" cy="332" r="3.4"/>
+      </g>
+      <!-- phage landing on top -->
+      <use xlink:href="#phage" transform="translate(100,190) scale(0.85)"/>
+      <!-- callout -->
+      <g stroke="#ff6b82" stroke-width="1.2" fill="none" opacity="0.85">
+        <path d="M196 300 L238 268 L262 268"/>
+      </g>
+      <text x="266" y="264" text-anchor="end" fill="#ff9db0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">尾丝识别受体</text>
+    </g>
+
+    <text x="24" y="566" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">尾丝特异性识别并结合</text>
+    <text x="24" y="592" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">细菌表面受体位点</text>
+    <text x="24" y="624" fill="#6f6a66" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">宿主识别 · 吸附定植</text>
+  </g>
+
+  <!-- Stage 02 注入 -->
+  <g transform="translate(330,170)">
+    <rect x="0" y="0" width="280" height="640" rx="18" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.07"/>
+    <circle cx="46" cy="46" r="24" fill="#ff284b"/>
+    <text x="46" y="54" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="22" font-weight="700">02</text>
+    <text x="82" y="54" fill="#f5f1ef" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700">注入</text>
+    <text x="82" y="78" fill="#8e8783" font-family="Georgia,serif" font-size="13" letter-spacing="1.5">INJECTION</text>
+
+    <g transform="translate(0,60)">
+      <use xlink:href="#bacterium" x="140" y="380"/>
+      <!-- empty phage on top: head with faint DNA, sheath -->
+      <use xlink:href="#phage" transform="translate(100,190) scale(0.85)"/>
+      <!-- injected DNA trail with glow -->
+      <path d="M140 350 L140 380 q-16 12 0 24 q16 12 0 24 q-16 12 6 24 q14 10 -2 22"
+            fill="none" stroke="#ff284b" stroke-width="3" filter="url(#glow)"/>
+      <g fill="#ff6b82">
+        <circle cx="152" cy="424" r="2.6"/><circle cx="138" cy="448" r="2.6"/><circle cx="146" cy="472" r="2.6"/>
+      </g>
+      <g stroke="#ff6b82" stroke-width="1.2" fill="none" opacity="0.85">
+        <path d="M188 402 L232 402 L256 424"/>
+      </g>
+      <text x="260" y="422" text-anchor="end" fill="#ff9db0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">尾鞘收缩 · 注入 DNA</text>
+    </g>
+
+    <text x="24" y="566" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">尾鞘收缩，将病毒遗传</text>
+    <text x="24" y="592" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">物质注入宿主胞内</text>
+    <text x="24" y="624" fill="#6f6a66" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">genome delivery</text>
+  </g>
+
+  <!-- Stage 03 合成 -->
+  <g transform="translate(620,170)">
+    <rect x="0" y="0" width="280" height="640" rx="18" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.07"/>
+    <circle cx="46" cy="46" r="24" fill="#ff284b"/>
+    <text x="46" y="54" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="22" font-weight="700">03</text>
+    <text x="82" y="54" fill="#f5f1ef" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700">合成</text>
+    <text x="82" y="78" fill="#8e8783" font-family="Georgia,serif" font-size="13" letter-spacing="1.5">BIOSYNTHESIS</text>
+
+    <g transform="translate(0,60)">
+      <rect x="45" y="332" width="190" height="96" rx="46" fill="url(#bact)" stroke="#6fb3c9" stroke-width="2.4"/>
+      <!-- fragmented host DNA -->
+      <path d="M70 380 q10 -8 20 0 M100 400 q10 -8 20 0 M150 372 q10 -8 20 0 M182 398 q10 -8 20 0"
+            fill="none" stroke="#9fd6e6" stroke-width="1.6" opacity="0.4"/>
+      <!-- phage DNA copies (red squiggles) -->
+      <g fill="none" stroke="#ff5a78" stroke-width="1.8" opacity="0.95">
+        <path d="M68 356 q14 -9 28 0 q-14 9 -28 0 q14 9 28 0"/>
+        <path d="M150 352 q14 -9 28 0 q-14 9 -28 0 q14 9 28 0"/>
+        <path d="M96 400 q14 -9 28 0 q-14 9 -28 0 q14 9 28 0"/>
+      </g>
+      <!-- protein subunits -->
+      <g fill="#ff284b" opacity="0.8">
+        <circle cx="80" cy="392" r="3"/><circle cx="92" cy="398" r="3"/><circle cx="128" cy="366" r="3"/>
+        <circle cx="180" cy="384" r="3"/><circle cx="170" cy="404" r="3"/><circle cx="112" cy="378" r="3"/>
+      </g>
+      <g stroke="#ff6b82" stroke-width="1.2" fill="none" opacity="0.85">
+        <path d="M232 360 L252 340"/>
+      </g>
+      <text x="258" y="334" text-anchor="end" fill="#ff9db0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">复制 DNA / 合成蛋白</text>
+    </g>
+
+    <text x="24" y="566" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">劫持宿主合成系统，</text>
+    <text x="24" y="592" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">大量复制 DNA 与蛋白</text>
+    <text x="24" y="624" fill="#6f6a66" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">host takeover</text>
+  </g>
+
+  <!-- Stage 04 组装 -->
+  <g transform="translate(910,170)">
+    <rect x="0" y="0" width="280" height="640" rx="18" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.07"/>
+    <circle cx="46" cy="46" r="24" fill="#ff284b"/>
+    <text x="46" y="54" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="22" font-weight="700">04</text>
+    <text x="82" y="54" fill="#f5f1ef" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700">组装</text>
+    <text x="82" y="78" fill="#8e8783" font-family="Georgia,serif" font-size="13" letter-spacing="1.5">ASSEMBLY</text>
+
+    <g transform="translate(0,60)">
+      <rect x="45" y="332" width="190" height="96" rx="46" fill="url(#bact)" stroke="#6fb3c9" stroke-width="2.4"/>
+      <!-- assembled small phages inside -->
+      <use xlink:href="#phage" transform="translate(62,348) scale(0.34)"/>
+      <use xlink:href="#phage" transform="translate(112,356) scale(0.30)"/>
+      <use xlink:href="#phage" transform="translate(160,346) scale(0.32)"/>
+      <!-- loose parts -->
+      <g fill="#ff284b" opacity="0.7">
+        <circle cx="100" cy="392" r="2.6"/><circle cx="140" cy="396" r="2.6"/><circle cx="180" cy="390" r="2.6"/>
+      </g>
+      <g stroke="#ff6b82" stroke-width="1.2" fill="none" opacity="0.85">
+        <path d="M150 372 L206 372 L230 392"/>
+      </g>
+      <text x="234" y="390" text-anchor="end" fill="#ff9db0" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">装配子代病毒粒子</text>
+    </g>
+
+    <text x="24" y="566" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">头部、尾部与基因组</text>
+    <text x="24" y="592" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">装配成完整子代粒子</text>
+    <text x="24" y="624" fill="#6f6a66" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">virion assembly</text>
+  </g>
+
+  <!-- Stage 05 裂解释放 -->
+  <g transform="translate(1200,170)">
+    <rect x="0" y="0" width="280" height="640" rx="18" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.07"/>
+    <circle cx="46" cy="46" r="24" fill="#ff284b"/>
+    <text x="46" y="54" text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="22" font-weight="700">05</text>
+    <text x="82" y="54" fill="#f5f1ef" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700">释放</text>
+    <text x="82" y="78" fill="#8e8783" font-family="Georgia,serif" font-size="13" letter-spacing="1.5">LYSIS &amp; RELEASE</text>
+
+    <g transform="translate(0,60)">
+      <!-- bursting bacterium: broken capsule arcs -->
+      <g fill="none" stroke="#6fb3c9" stroke-width="2.4" opacity="0.8" stroke-linecap="round">
+        <path d="M55 372 q-8 -40 40 -44 l24 -2"/>
+        <path d="M225 372 q8 -40 -40 -44 l-24 -2"/>
+        <path d="M70 410 q14 20 50 18"/>
+        <path d="M210 410 q-14 20 -50 18"/>
+      </g>
+      <!-- debris -->
+      <g fill="#6fb3c9" opacity="0.45">
+        <circle cx="92" cy="356" r="2.4"/><circle cx="110" cy="344" r="2"/><circle cx="188" cy="352" r="2.4"/>
+        <circle cx="168" cy="340" r="2"/><circle cx="140" cy="426" r="2.2"/>
+      </g>
+      <!-- released phages flying outward -->
+      <use xlink:href="#phage" transform="translate(46,300) scale(0.42) rotate(-24 40 80)"/>
+      <use xlink:href="#phage" transform="translate(150,286) scale(0.40)"/>
+      <use xlink:href="#phage" transform="translate(96,352) scale(0.36) rotate(16 40 80)"/>
+      <use xlink:href="#phage" transform="translate(176,356) scale(0.34) rotate(-18 40 80)"/>
+      <!-- motion rays -->
+      <g stroke="#ff284b" stroke-width="1.6" opacity="0.7" stroke-linecap="round">
+        <path d="M120 300 L120 274"/><path d="M74 316 L58 298"/><path d="M186 314 L202 296"/>
+      </g>
+    </g>
+
+    <text x="24" y="566" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">宿主裂解释放大量</text>
+    <text x="24" y="592" fill="#cfc9c5" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="15">子代噬菌体，再侵染</text>
+    <text x="24" y="624" fill="#6f6a66" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">lytic release</text>
+  </g>
+
+  <!-- ===== Flow arrows ===== -->
+  <g fill="#ff284b" opacity="0.9">
+    <polygon points="322,480 336,480 336,474 350,486 336,498 336,492 322,492"/>
+    <polygon points="612,480 626,480 626,474 640,486 626,498 626,492 612,492"/>
+    <polygon points="902,480 916,480 916,474 930,486 916,498 916,492 902,492"/>
+    <polygon points="1192,480 1206,480 1206,474 1220,486 1206,498 1206,492 1192,492"/>
+  </g>
+
+  <!-- ===== Footer note ===== -->
+  <line x1="60" y1="852" x2="1460" y2="852" stroke="#ffffff" stroke-width="1" opacity="0.08"/>
+  <text x="60" y="892" fill="#8e8783" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14">科学问题：噬菌体如何识别并侵染宿主细菌　·　模型：T4 类有尾噬菌体裂解周期五阶段</text>
+  <text x="60" y="922" fill="#6f6a66" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="13">简化说明：为突出核心机制，省略部分非关键蛋白结构；示意非按比例。视觉策略：C4D 三维建模 + AE 动态合成与标注。</text>
+  <text x="1460" y="922" text-anchor="end" fill="#ff6b82" font-family="Georgia,serif" font-size="13" letter-spacing="2">LI HONG · 2025</text>
+</svg>
